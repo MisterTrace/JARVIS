@@ -1,0 +1,294 @@
+2026-02-22 11:49:01,862 | INFO | jarvis | OK
+2026-02-22 12:04:14,493 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:04:15,963 | INFO | jarvis | Модель загружена.
+2026-02-22 12:04:16,696 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:17,262 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:17,840 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:18,409 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:18,985 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:19,565 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:20,134 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:20,708 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:21,301 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:21,885 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:22,453 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:23,019 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:23,585 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:24,147 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:24,706 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:25,265 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:25,829 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:26,396 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:26,952 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:27,540 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:28,092 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:28,652 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:29,225 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:29,790 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:30,358 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:30,911 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:31,476 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:32,036 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:32,600 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:33,160 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:33,734 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:34,309 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:34,869 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:35,432 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:35,994 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:36,559 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:37,127 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:37,693 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:38,247 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:38,819 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:39,384 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:39,952 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:40,517 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:41,091 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:41,665 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:42,233 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:42,780 | INFO | jarvis | Завершение работы...
+2026-02-22 12:04:42,802 | ERROR | jarvis | Ошибка распознавания: initializer for ctype 'char *' must be a cdata pointer, not _cffi_backend.buffer
+2026-02-22 12:04:42,802 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:05:28,410 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:05:29,054 | INFO | jarvis | Модель загружена.
+2026-02-22 12:06:21,735 | INFO | jarvis | Услышано: джарвис привет
+2026-02-22 12:06:51,202 | INFO | jarvis | Услышано: джарвис не услышал
+2026-02-22 12:07:12,598 | INFO | jarvis | Услышано: джарвис который час
+2026-02-22 12:07:31,619 | INFO | jarvis | Услышано: джарвис стоп
+2026-02-22 12:07:50,942 | INFO | jarvis | Завершение работы...
+2026-02-22 12:08:01,941 | INFO | jarvis | Завершение работы...
+2026-02-22 12:08:24,985 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:10:45,755 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:10:45,868 | INFO | jarvis | TTS: выбран голос Microsoft Irina Desktop - Russian
+2026-02-22 12:10:48,563 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:10:49,102 | INFO | jarvis | Модель загружена.
+2026-02-22 12:10:52,883 | INFO | jarvis | Услышано: джарвис привет
+2026-02-22 12:10:52,884 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:10:59,276 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:11:03,789 | INFO | jarvis | Услышано: джарвис привет
+2026-02-22 12:11:03,789 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:11:17,690 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:11:21,071 | INFO | jarvis | Услышано: джарвис привет
+2026-02-22 12:11:21,073 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:11:28,003 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:11:31,464 | INFO | jarvis | Услышано: джарвис стоп
+2026-02-22 12:11:31,466 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:11:33,777 | INFO | jarvis | Завершение работы...
+2026-02-22 12:12:54,779 | INFO | jarvis | Завершение работы...
+2026-02-22 12:12:55,279 | INFO | jarvis | Завершение работы...
+2026-02-22 12:13:04,822 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:13:08,266 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:13:08,389 | INFO | jarvis | TTS: выбран голос Microsoft Irina Desktop - Russian
+2026-02-22 12:13:11,084 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:13:11,852 | INFO | jarvis | Модель загружена.
+2026-02-22 12:13:17,634 | INFO | jarvis | Услышано: джарвис привет
+2026-02-22 12:13:17,634 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:13:21,639 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:13:29,914 | INFO | jarvis | Услышано: рейс привет
+2026-02-22 12:13:35,016 | INFO | jarvis | Услышано: джарвис привет
+2026-02-22 12:13:35,018 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:13:41,188 | INFO | jarvis | TTS: озвучиваю «Сейчас 12 часов 13 минут»
+2026-02-22 12:13:49,472 | INFO | jarvis | Услышано: сделай громкость на тридцать
+2026-02-22 12:13:59,586 | INFO | jarvis | Услышано: джарвис привет
+2026-02-22 12:13:59,588 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:14:06,238 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:14:19,992 | INFO | jarvis | Услышано: сделай погромче
+2026-02-22 12:14:30,589 | INFO | jarvis | Услышано: джарвис сделай погромче
+2026-02-22 12:14:30,590 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:14:36,020 | ERROR | jarvis | Ошибка инициализации pycaw: 'AudioDevice' object has no attribute 'Activate'
+2026-02-22 12:14:36,020 | ERROR | jarvis | Ошибка получения громкости: 'AudioDevice' object has no attribute 'Activate'
+2026-02-22 12:14:36,084 | ERROR | jarvis | Ошибка инициализации pycaw: 'AudioDevice' object has no attribute 'Activate'
+2026-02-22 12:14:36,084 | ERROR | jarvis | Ошибка установки громкости: 'AudioDevice' object has no attribute 'Activate'
+2026-02-22 12:14:43,697 | INFO | jarvis | Услышано: джарвис стоп
+2026-02-22 12:14:43,698 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:14:50,729 | INFO | jarvis | Завершение работы...
+2026-02-22 12:14:51,774 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:17:43,289 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:17:43,410 | INFO | jarvis | TTS: выбран голос Microsoft Irina Desktop - Russian
+2026-02-22 12:17:46,108 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:17:46,650 | INFO | jarvis | Модель загружена.
+2026-02-22 12:17:50,429 | INFO | jarvis | Услышано: джарвис привет
+2026-02-22 12:17:50,431 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:17:54,454 | INFO | jarvis | TTS: озвучиваю «Сейчас 12 часов 17 минут»
+2026-02-22 12:18:00,721 | INFO | jarvis | Услышано: погромче
+2026-02-22 12:18:06,823 | INFO | jarvis | Услышано: джарвис сделай погромче
+2026-02-22 12:18:06,825 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:18:21,215 | INFO | jarvis | Услышано: джарвис включи звук на максимум
+2026-02-22 12:18:21,215 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:18:39,388 | INFO | jarvis | Услышано: джарвис сделай громче
+2026-02-22 12:18:39,388 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:18:46,859 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:18:54,140 | INFO | jarvis | Услышано: что ты
+2026-02-22 12:18:57,227 | INFO | jarvis | Услышано: делай граф пришла три
+2026-02-22 12:19:07,793 | INFO | jarvis | Услышано: джарвис сделай погромче
+2026-02-22 12:19:07,794 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:19:18,555 | INFO | jarvis | Услышано: джарвис сделай погромче
+2026-02-22 12:19:18,557 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:19:30,183 | INFO | jarvis | Услышано: джарвис сделай громкость на пятьдесят
+2026-02-22 12:19:30,183 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:19:45,217 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:19:54,619 | INFO | jarvis | Услышано: джарвис стоп
+2026-02-22 12:19:54,621 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:19:57,584 | INFO | jarvis | Завершение работы...
+2026-02-22 12:26:01,143 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:28:38,576 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:28:40,322 | ERROR | jarvis | Ошибка TTS: No audio was received. Please verify that your parameters are correct.
+2026-02-22 12:28:42,767 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:28:43,452 | INFO | jarvis | Модель загружена.
+2026-02-22 12:28:46,793 | INFO | jarvis | Услышано: привет
+2026-02-22 12:28:46,801 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:28:47,384 | ERROR | jarvis | Ошибка TTS: No audio was received. Please verify that your parameters are correct.
+2026-02-22 12:28:58,653 | INFO | jarvis | Услышано: спец джарвис привет
+2026-02-22 12:28:58,653 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:28:59,467 | ERROR | jarvis | Ошибка TTS: No audio was received. Please verify that your parameters are correct.
+2026-02-22 12:29:01,297 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:29:02,217 | ERROR | jarvis | Ошибка TTS: No audio was received. Please verify that your parameters are correct.
+2026-02-22 12:29:10,424 | INFO | jarvis | Услышано: джарвис сто
+2026-02-22 12:29:10,424 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:29:10,889 | ERROR | jarvis | Ошибка TTS: No audio was received. Please verify that your parameters are correct.
+2026-02-22 12:29:12,483 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:29:13,603 | ERROR | jarvis | Ошибка TTS: No audio was received. Please verify that your parameters are correct.
+2026-02-22 12:29:16,130 | INFO | jarvis | Завершение работы...
+2026-02-22 12:29:18,240 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:29:53,970 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:30:01,659 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:30:02,247 | INFO | jarvis | Модель загружена.
+2026-02-22 12:30:07,588 | INFO | jarvis | Услышано: джервис привет
+2026-02-22 12:30:07,592 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:30:17,544 | INFO | jarvis | Услышано: привет
+2026-02-22 12:30:17,544 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:30:28,250 | INFO | jarvis | Услышано: джарвис сто
+2026-02-22 12:30:28,250 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:30:30,660 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:30:39,410 | INFO | jarvis | Завершение работы...
+2026-02-22 12:30:43,425 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:31:18,219 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:31:21,968 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:31:22,799 | INFO | jarvis | Модель загружена.
+2026-02-22 12:31:28,662 | INFO | jarvis | Услышано: джарвис открой блокнот
+2026-02-22 12:31:28,662 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:31:31,389 | INFO | jarvis | TTS: озвучиваю «Открываю.»
+2026-02-22 12:31:37,993 | INFO | jarvis | Услышано: джарвис закрыл блокнот
+2026-02-22 12:31:37,993 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:31:40,298 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:31:48,093 | INFO | jarvis | Услышано: с открой браузер
+2026-02-22 12:31:48,119 | INFO | jarvis | TTS: озвучиваю «Открываю.»
+2026-02-22 12:31:58,131 | INFO | jarvis | Услышано: да разве что ты можешь
+2026-02-22 12:31:58,132 | INFO | jarvis | TTS: озвучиваю «Я Джарвис, ваш голосовой ассистент.»
+2026-02-22 12:32:08,021 | INFO | jarvis | Услышано: джерри с открой блокнот
+2026-02-22 12:32:08,077 | INFO | jarvis | TTS: озвучиваю «Открываю.»
+2026-02-22 12:32:13,155 | INFO | jarvis | Услышано: с музыку
+2026-02-22 12:32:13,156 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:32:23,936 | INFO | jarvis | Услышано: ай
+2026-02-22 12:32:23,938 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:32:29,002 | INFO | jarvis | Завершение работы...
+2026-02-22 12:32:29,715 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:33:57,291 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:34:00,994 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:34:01,676 | INFO | jarvis | Модель загружена.
+2026-02-22 12:34:05,403 | INFO | jarvis | Услышано: же из приезд
+2026-02-22 12:34:05,411 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:34:13,380 | INFO | jarvis | Услышано: с привет
+2026-02-22 12:34:13,381 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:34:21,094 | INFO | jarvis | Услышано: привет
+2026-02-22 12:34:21,096 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:34:28,881 | INFO | jarvis | Услышано: привет
+2026-02-22 12:34:28,881 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:34:37,124 | INFO | jarvis | Услышано: открой блокнот
+2026-02-22 12:34:37,223 | INFO | jarvis | TTS: озвучиваю «Открываю.»
+2026-02-22 12:34:46,223 | INFO | jarvis | Услышано: закрыл блокнот
+2026-02-22 12:34:46,224 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:34:54,159 | INFO | jarvis | Услышано: нот
+2026-02-22 12:34:54,161 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:35:03,308 | INFO | jarvis | Услышано: закрой блокнот
+2026-02-22 12:35:03,494 | INFO | jarvis | TTS: озвучиваю «Закрываю.»
+2026-02-22 12:35:09,218 | INFO | jarvis | Услышано: открой с пути фай
+2026-02-22 12:35:09,219 | INFO | jarvis | TTS: озвучиваю «Приложение не найдено.»
+2026-02-22 12:35:15,812 | INFO | jarvis | Услышано: открой музыку
+2026-02-22 12:35:15,813 | INFO | jarvis | TTS: озвучиваю «Приложение не найдено.»
+2026-02-22 12:35:27,070 | INFO | jarvis | Завершение работы...
+2026-02-22 12:35:27,120 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:35:59,998 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:36:04,043 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:36:04,798 | INFO | jarvis | Модель загружена.
+2026-02-22 12:36:08,586 | INFO | jarvis | Услышано: открой пути фай
+2026-02-22 12:36:08,594 | INFO | jarvis | TTS: озвучиваю «Приложение не найдено.»
+2026-02-22 12:36:15,191 | INFO | jarvis | Услышано: открой с пути фай
+2026-02-22 12:36:15,192 | INFO | jarvis | TTS: озвучиваю «Приложение не найдено.»
+2026-02-22 12:36:21,917 | INFO | jarvis | Услышано: открой с пути фай
+2026-02-22 12:36:21,918 | INFO | jarvis | TTS: озвучиваю «Приложение не найдено.»
+2026-02-22 12:36:29,481 | INFO | jarvis | Услышано: открой под формой
+2026-02-22 12:36:29,482 | INFO | jarvis | TTS: озвучиваю «Приложение не найдено.»
+2026-02-22 12:36:31,953 | INFO | jarvis | Завершение работы...
+2026-02-22 12:36:32,497 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:38:02,912 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:38:06,646 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:38:07,619 | INFO | jarvis | Модель загружена.
+2026-02-22 12:38:14,950 | INFO | jarvis | Услышано: открой с пути фай
+2026-02-22 12:38:14,971 | INFO | jarvis | TTS: озвучиваю «Открываю.»
+2026-02-22 12:38:26,017 | INFO | jarvis | Услышано: закрой пути фай
+2026-02-22 12:38:26,146 | INFO | jarvis | TTS: озвучиваю «Закрываю.»
+2026-02-22 12:38:31,243 | INFO | jarvis | Услышано: молодец
+2026-02-22 12:38:31,243 | INFO | jarvis | TTS: озвучиваю «Не удалось распознать команду. Попробуйте снова.»
+2026-02-22 12:38:40,173 | INFO | jarvis | Завершение работы...
+2026-02-22 12:38:44,224 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:46:19,586 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:46:23,427 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:46:24,081 | INFO | jarvis | Модель загружена.
+2026-02-22 12:46:28,787 | INFO | jarvis | Услышано: джарвис открой музыку
+2026-02-22 12:46:28,788 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:46:31,337 | INFO | jarvis | TTS: озвучиваю «Приложение не найдено.»
+2026-02-22 12:46:37,078 | INFO | jarvis | Услышано: открой пути фай
+2026-02-22 12:46:37,099 | INFO | jarvis | TTS: озвучиваю «Открываю.»
+2026-02-22 12:46:44,115 | INFO | jarvis | Услышано: джарвис включи музыку
+2026-02-22 12:46:44,116 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:46:46,357 | INFO | jarvis | TTS: озвучиваю «Включаю.»
+2026-02-22 12:46:59,282 | INFO | jarvis | Услышано: руку
+2026-02-22 12:47:03,352 | INFO | jarvis | TTS: озвучиваю «Моя вина — не разобрал. Скажите ещё раз?»
+2026-02-22 12:47:13,001 | INFO | jarvis | Услышано: джарвис закрой спаде фай
+2026-02-22 12:47:13,002 | INFO | jarvis | TTS: озвучиваю «Слушаю.»
+2026-02-22 12:47:15,342 | INFO | jarvis | TTS: озвучиваю «Не удалось закрыть.»
+2026-02-22 12:47:21,306 | INFO | jarvis | Услышано: закрой пути фай
+2026-02-22 12:47:21,479 | INFO | jarvis | TTS: озвучиваю «Закрываю.»
+2026-02-22 12:47:30,262 | INFO | jarvis | Услышано: что насчёт зайцами спросим
+2026-02-22 12:47:34,330 | INFO | jarvis | TTS: озвучиваю «К сожалению, не понял. Попробуйте сформулировать иначе.»
+2026-02-22 12:47:45,289 | INFO | jarvis | Услышано: сам открой блокнот
+2026-02-22 12:47:45,369 | INFO | jarvis | TTS: озвучиваю «Открываю.»
+2026-02-22 12:47:52,920 | INFO | jarvis | Услышано: напиши что-нибудь
+2026-02-22 12:47:56,997 | INFO | jarvis | TTS: озвучиваю «Не совсем понял. Что вы имели в виду?»
+2026-02-22 12:48:06,651 | INFO | jarvis | Услышано: напиши слова родина
+2026-02-22 12:48:10,698 | INFO | jarvis | TTS: озвучиваю «К сожалению, не понял. Попробуйте сформулировать иначе.»
+2026-02-22 12:48:19,210 | INFO | jarvis | Услышано: стоп
+2026-02-22 12:48:19,211 | INFO | jarvis | TTS: озвучиваю «Хорошо.»
+2026-02-22 12:48:24,794 | INFO | jarvis | Завершение работы...
+2026-02-22 12:48:24,866 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:49:05,855 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:49:09,736 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:49:10,399 | INFO | jarvis | Модель загружена.
+2026-02-22 12:49:13,693 | INFO | jarvis | Услышано: открой браузеров
+2026-02-22 12:49:13,724 | INFO | jarvis | TTS: озвучиваю «Открываю.»
+2026-02-22 12:49:21,005 | INFO | jarvis | Услышано: сокровищ браузер
+2026-02-22 12:49:25,083 | INFO | jarvis | TTS: озвучиваю «Понял.»
+2026-02-22 12:49:28,848 | INFO | jarvis | Завершение работы...
+2026-02-22 12:49:29,779 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 12:54:05,048 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 12:54:09,000 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 12:54:09,554 | INFO | jarvis | Модель загружена.
+2026-02-22 12:54:12,858 | INFO | jarvis | Услышано: открой пути фай
+2026-02-22 12:54:12,885 | INFO | jarvis | TTS: озвучиваю «Открываю.»
+2026-02-22 12:54:20,687 | INFO | jarvis | Услышано: найди песню богемская рапсодия
+2026-02-22 12:54:20,707 | INFO | jarvis | TTS: озвучиваю «Ищу «богемская рапсодия».»
+2026-02-22 12:54:28,248 | INFO | jarvis | Услышано: включи песня
+2026-02-22 12:54:28,249 | INFO | jarvis | TTS: озвучиваю «Приложение не найдено.»
+2026-02-22 12:54:36,966 | INFO | jarvis | Услышано: включи музыку
+2026-02-22 12:54:36,968 | INFO | jarvis | TTS: озвучиваю «Включаю.»
+2026-02-22 12:54:48,306 | INFO | jarvis | Услышано: включи и богемскую рапсодию
+2026-02-22 12:54:48,307 | INFO | jarvis | TTS: озвучиваю «Приложение не найдено.»
+2026-02-22 12:54:53,746 | INFO | jarvis | Завершение работы...
+2026-02-22 12:54:57,300 | INFO | jarvis | JARVIS остановлен.
+2026-02-22 17:13:14,175 | INFO | jarvis | TTS: озвучиваю «Джарвис активирован.»
+2026-02-22 17:13:18,203 | INFO | jarvis | Загрузка модели Vosk...
+2026-02-22 17:13:18,963 | INFO | jarvis | Модель загружена.
+2026-02-22 17:13:22,204 | INFO | jarvis | Завершение работы...
+2026-02-22 17:13:45,760 | INFO | jarvis | JARVIS остановлен.
